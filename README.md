@@ -148,7 +148,3 @@ Cannot instantiate abstract class ReportExporter
 `export()` is final so every report follows the same steps: header, rows, footer. `formatHeader()` and `formatRow()` are abstract because each format must supply its own version.
 
 The interface says what an exporter can do, and `saveReport()` depends only on that. The abstract class holds the shared data and steps, and cannot be instantiated. The trait is a reusable piece of code (`stamp()`) that any class can use without inheriting from another class.
-
-## AI use statement
-
-I used Claude (an AI tool by Anthropic). I gave it the assignment sheet and it wrote the code, the test programs and the explanations in this README, and ran the tests to produce the output shown.
