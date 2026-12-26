@@ -1,5 +1,5 @@
 <?php
-// Name: Agumbillah Ted Sacksera | Student ID: 22472520 | Question 2
+// Name: Agumbillah Ted Sacksera | Student ID: 22472520 | Question 02
 
 class Product
 {
